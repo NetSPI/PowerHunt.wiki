@@ -1,8 +1,8 @@
-**Home** <Br>
-* [Setup](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Setup) <Br>
-* [Command Examples](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Commands-Examples) <Br>
-* [Reporting](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/reporting)<Br>
-* [Credits](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Credits)<Br>
+**[Home](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki)<Br>**
+**[Setup](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Setup) <Br>**
+**[Command Examples](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Commands-Examples) <Br>**
+**[Reporting](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/reporting)<Br>**
+**[Credits](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Credits)<Br>**
 
 ***
 * [Framework Overview](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Framework-Structure) <Br>
