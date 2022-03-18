@@ -33,7 +33,9 @@ Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 1
 </pre> 
 
 ## Invoke-HuntPersistPR Output
-Below is a summary of the output generated from Invoke-HuntPersistPR. Each run of the script will generate its own folder that includes the domain and the associated date/timestamp.  Files generated from Invoke-HuntPersistPR can be found in the following directories:
+Below is a summary of the output generated from Invoke-HuntPersistPR. Each run of the script will generate its own folder that includes the domain and the associated date/timestamp.  Files generated from Invoke-HuntPersistPR can be found in the following directories.
+
+#### Command Output Directories
 |Directory|Description
 |:-------------------------------------------------------|:-----------
 |\discovery|Files contianing active domain computers with PS remoting enabled sampled during testing.
