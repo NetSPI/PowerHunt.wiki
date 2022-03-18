@@ -1,4 +1,4 @@
-## Setup Instructions
+## Setup 
 * Download the full project with subdirectories to the system that you will be running the data collection from.
 * Import the Invoke-HuntPersistPR.psm1 script.
 * Run the command with the desired parameters.
