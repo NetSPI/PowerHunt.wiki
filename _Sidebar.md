@@ -8,5 +8,5 @@
 * **[Directory Structure](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Framework-Structure) <Br>**
 * **[Collection Modules](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/collection-modules) <Br>**
 * **[Analysis Modules](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/analysis-modules) <Br>**
-* **[Lists](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/lists)<Br>**
+* **[Analysis Lists](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Analysis-Lists)<Br>**
 
