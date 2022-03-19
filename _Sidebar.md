@@ -1,6 +1,6 @@
 
 **User Guide**
-* **[Code Link](https://github.com/NetSPI/Invoke-HuntPersistPR/)**<Br>
+* **[Back to Code](https://github.com/NetSPI/Invoke-HuntPersistPR/)**<Br>
 * **[Setup & Requirements](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Setup-&-Requirements) <Br>**
 * **[Command Examples](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Commands-Examples) <Br>**
 * **[Reporting](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/reporting)<Br>**
