@@ -15,7 +15,7 @@ Below is a summary of the currently supported collection modules.
 |collect-startup-registry-run|T1547.001|Collect information from registry run keys|HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\
 |collect-installed-software|T1505|Installed Software|Get-Software
 |collect-named-pipes|T1570|Collect information from named pipes|Get-ChildItem \\.\pipe\
-|collect-events-4732|T1136.001|Event 4732|Collect information from 4732 events (member added to security-enabled local group)|Get-WinEvent -FilterHashtable @{logname="security"; id="4732"}
-|collect-events-1102|T1070.001|Event 1102|Collect information from 1102 events (audit log cleared)|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"}
+|collect-events-4732|T1136.001|Event 4732|Get-WinEvent -FilterHashtable @{logname="security"; id="4732"}
+|collect-events-1102|T1070.001|Event 1102|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"} 
 |collect-process|T1057|Collects list of running processes.|Get-WMIObject Win32_Process
   
