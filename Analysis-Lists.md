@@ -4,6 +4,7 @@ Analysis lists are text file lists used by one or more analysis modules.  The in
 All analysis lists are stored in the [windows\modules\lists](https://github.com/NetSPI/Invoke-HuntPersistPR/tree/main/windows/modules/lists) folder and are used by analysis modules at run time. 
 
 #### Current Modules
+Below is a list of the current analysis lists.
 
 |List Name| Description
 |:-------------------------------------------------------|:-----------
