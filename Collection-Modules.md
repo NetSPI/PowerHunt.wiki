@@ -2,7 +2,7 @@
 Collection modules are used query data from target systems.  They typically target a single data source. Below is a summary of the currently supported collection modules. 
 
 #### Adding New Collection Modules
-All collection modules are automatically loaded from the windows\modules\collection folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
+All collection modules are automatically loaded from the [windows\modules\collection](https://github.com/NetSPI/Invoke-HuntPersistPR/tree/main/windows/modules/collection) folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
 
 #### Current Modules
 |Module<Br>Name|Mitre ATT&CK ID|Module<br>Description|Collection<br>Method
