@@ -12,3 +12,8 @@
 * **[Analysis Modules](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/analysis-modules) <Br>**
 * **[Analysis Lists](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Analysis-Lists)<Br>**
 
+**Recommended Projects**
+* **[CimSweep](https://github.com/PowerShellMafia/CimSweep)**<Br>
+* **[PSHunt](https://github.com/Infocyte/PSHunt)**<Br>
+* **[PSRecon](https://github.com/gfoss/PSRecon)**<Br>
+
