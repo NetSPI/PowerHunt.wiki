@@ -1,4 +1,3 @@
-## Analysis Modules 
 Analysis modules are used to filter collected data in a way that makes it easier to find known threats, suspicious behavior, and environmental anomalies.  Additionally, the .csv files generated from the filtering can be consumed by another tool like Jupyter notebooks. 
 
 #### Adding New Analysis Modules
