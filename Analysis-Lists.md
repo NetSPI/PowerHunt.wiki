@@ -1,4 +1,3 @@
-## Analysis Lists
 Analysis lists are text file lists used by one or more modules.  The intent is to store them in one place so they can be updated without having to update multiple modules.
 
 #### Adding New Analysis Modules
