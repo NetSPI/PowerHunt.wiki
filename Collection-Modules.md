@@ -1,9 +1,10 @@
-Collection modules are used query data from target systems.  They typically target a single data source. Below is a summary of the currently supported collection modules. 
+Collection modules are used query data from target systems.  They typically target a single data source. Most of the default modules that can parse file paths will capture a md5 hash of the file, the file owner, and PE security file details along with the data source relevant information.
 
 #### Adding New Collection Modules
 All collection modules are automatically loaded from the [windows\modules\collection](https://github.com/NetSPI/Invoke-HuntPersistPR/tree/main/windows/modules/collection) folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
 
 #### Current Modules
+Below is a summary of the currently supported collection modules. 
 |Module<Br>Name|Mitre ATT&CK ID|Module<br>Description|Collection<br>Method
 |:-------------------------------------------------------|:-----------|:-----------|:-----------|
 |collect-tasks|T1053.002|Collects Windows scheduled task information.|Get-ScheduledTask
