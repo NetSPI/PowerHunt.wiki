@@ -1,4 +1,4 @@
-Invoke-HuntPersistPR will not work in every environment because it requires PowerShell Remoting for data collection.  Below is a list of some open source hunting projects that can help.
+Invoke-HuntPersistPR will not work in every environment because it requires PowerShell Remoting for data collection.  Below is a list of some open source hunting projects that can help if that's the case for your environment.
 |Project|Description|Link
 |:-------------------------------------------------------|:-----------|:-----------
 |PSHunt|PSHunt is a Powershell Threat Hunting Module designed to scan remote endpoints* for indicators of compromise or survey them for more comprehensive information related to state of those systems (active processes, autostarts, configurations, and/or logs).|https://github.com/Infocyte/PSHunt
