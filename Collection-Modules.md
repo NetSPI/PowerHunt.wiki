@@ -1,4 +1,3 @@
-## Collection Modules
 Collection modules are used query data from target systems.  They typically target a single data source. Below is a summary of the currently supported collection modules. 
 
 #### Adding New Collection Modules
