@@ -1,5 +1,11 @@
 ## Analysis Modules 
 Analysis modules are used to filter collected data in a way that makes it easier to find known threats, suspicious behavior, and environmental anomalies.  Additionally, the .csv files generated from the filtering can be consumed by another tool like Jupyter notebooks. 
+
+#### Adding New Analysis Modules
+All analysis modules are automatically loaded from the windows\modules\analysis folder and ran offline against collected data sources based on matching module names. For example, all analysis modules that start with "analysis-tasks" will be ran against the "collect-tasks" data source. It's not very elegant, but it'ss functional and seems to make adding new modules easy as long as you name them correctly. :)
+
+#### Current Modules
+
 |Module<br>Name|Module<br>Description|Data Source
 |:-------------------------------------------------------|:-----------|:-----------|
 |analyze-services-lolbas|tbd|collect-services
@@ -36,6 +42,3 @@ Analysis modules are used to filter collected data in a way that makes it easier
 |analyze-installed-software-offsec-software|tbd|collect-installed-software
 |analyze-named-pipes-known-bad|tbd|collect-named-pipes
 |analyze-events-4732-add-user|tbd|collect-events-4732
-
-#### Adding New Analysis Modules
-All analysis modules are automatically loaded from the windows\modules\analysis folder and ran offline against collected data sources based on matching module names. For example, all analysis modules that start with "analysis-tasks" will be ran against the "collect-tasks" data source. It's not very elegant, but it'ss functional and seems to make adding new modules easy as long as you name them correctly. :)
