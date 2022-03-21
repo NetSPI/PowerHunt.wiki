@@ -5,7 +5,7 @@
 * **[Command Examples](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Commands-Examples) <Br>**
 * **[Reporting](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/reporting)<Br>**
 * **[Credits](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Credits)<Br>**
-**[Recommended Projects](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Recommended-Open-Source-Projects)**
+* **[Recommended Projects](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Recommended-Open-Source-Projects)**
 
 **Developer Guide**
 * **[Directory Structure](https://github.com/NetSPI/Invoke-HuntPersistPR/wiki/Framework-Structure) <Br>**
