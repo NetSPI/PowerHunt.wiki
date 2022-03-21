@@ -1,5 +1,10 @@
 ## Collection Modules
 Collection modules are used query data from target systems.  They typically target a single data source. Below is a summary of the currently supported collection modules. 
+
+#### Adding New Collection Modules
+All collection modules are automatically loaded from the windows\modules\collection folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
+
+#### Current Modules
 |Module<Br>Name|Mitre ATT&CK ID|Module<br>Description|Collection<br>Method
 |:-------------------------------------------------------|:-----------|:-----------|:-----------|
 |collect-tasks|T1053.002|Collects Windows scheduled task information.|Get-ScheduledTask
@@ -14,5 +19,3 @@ Collection modules are used query data from target systems.  They typically targ
 |collect-events-1102|T1070.001|Event 1102|Collect information from 1102 events (audit log cleared)|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"}
 |collect-process|T1057|Collects list of running processes.|Get-WMIObject Win32_Process
   
-#### Adding New Collection Modules
-All collection modules are automatically loaded from the windows\modules\collection folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
