@@ -7,15 +7,15 @@ All collection modules are automatically loaded from the [windows\modules\collec
 Below is a summary of the currently supported collection modules. 
 |Module<Br>Name|Mitre ATT&CK ID|Module<br>Description|Collection<br>Method
 |:-------------------------------------------------------|:-----------|:-----------|:-----------|
-|collect-tasks|T1053.002|Collects Windows scheduled task information.|Get-ScheduledTask
-|collect-services|T1569.002|Collects Windows service information.|Get-WmiObject -Class win32_service
-|collect-wmi-providers|T1047|Collects WMI provider information.|Get-WmiObject -Class __Win32Provider
-|collect-wmi-subscriptions|T1546.003|WMI Subscriptions|Collects WMI subscription information.|Get-WmiObject -Namespace root/subscription
-|collect-startup-user-folders|T1547.001|Collect information from user startup folders|C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\ <br> C:\user\[username]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
-|collect-startup-registry-run|T1547.001|Collect information from registry run keys|HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\
-|collect-installed-software|T1505|Installed Software|Get-Software
-|collect-named-pipes|T1570|Collect information from named pipes|Get-ChildItem \\.\pipe\
+|collect-tasks|T1053.002|Collect Windows scheduled task information.|Get-ScheduledTask
+|collect-services|T1569.002|Collect Windows service information.|Get-WmiObject -Class win32_service
+|collect-wmi-providers|T1047|Collect WMI provider information.|Get-WmiObject -Class __Win32Provider
+|collect-wmi-subscriptions|T1546.003|Collect WMI subscription information.|Get-WmiObject -Namespace root/subscription
+|collect-startup-user-folders|T1547.001|Collect information from user startup folders.|C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\ <br> C:\user\[username]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+|collect-startup-registry-run|T1547.001|Collect information from registry run keys.|HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\
+|collect-installed-software|T1505|Collect installed software list.|Get-Software
+|collect-named-pipes|T1570|Collect information from named pipes.|Get-ChildItem \\.\pipe\
 |collect-events-4732|T1136.001|Event 4732: Member added to security group.|Get-WinEvent -FilterHashtable @{logname="security"; id="4732"}
 |collect-events-1102|T1070.001|Event 1102: Audit log cleared.|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"} 
-|collect-process|T1057|Collects list of running processes.|Get-WMIObject Win32_Process
+|collect-process|T1057|Collect list of running processes.|Get-WMIObject Win32_Process
   
