@@ -1,7 +1,9 @@
-Collection modules are used query data from target systems.  They typically target a single data source. Most of the default modules that can parse file paths will capture a md5 hash of the file, the file owner, and PE security file details along with the data source relevant information.
+Collection modules are used query data from target systems.  They typically target a single data source. Most of the default modules that can parse file paths will capture a md5 hash of the file, the file owner, and PE security file details along with the data source relevant information. 
 
 #### Adding New Collection Modules
-All collection modules are automatically loaded from the [windows\modules\collection](https://github.com/NetSPI/Invoke-HuntPersistPR/tree/main/windows/modules/collection) folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically.
+All collection modules are automatically loaded from the [windows\modules\collection](https://github.com/NetSPI/Invoke-HuntPersistPR/tree/main/windows/modules/collection) folder and ran against established PowerShell Remoting systems. You can add your own there and they will be run automatically. <br>
+
+By default, all collection modules will be run.  To run a subset of the collection modules simply remove the modules you dont want to run.
 
 #### Current Modules
 Below is a summary of the currently supported collection modules. 
