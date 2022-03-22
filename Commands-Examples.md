@@ -1,3 +1,6 @@
+#### Important Note
+All subfolders from this project must be present in the directory you execute Invoke-HuntPersistPR from.
+
 ## Domain Joined System
 ### Example 1
 The example below shows the syntax for running the script from a domain joined system without providing alternative credentials or a specific domain controller.
