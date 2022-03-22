@@ -13,7 +13,7 @@ All subfolders from this project must be present in the directory you execute In
 |Only run collection modules.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
 |Only run analysis modules.| Invoke-HuntPersistPR -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
 
-## Command Output Example
+## Command Output
 <pre>
 ===========================================
  INVOKE-HUNTPERSISTPR
