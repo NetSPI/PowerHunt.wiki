@@ -1,6 +1,7 @@
 #### Important Note
 All subfolders from this project must be present in the directory you execute Invoke-HuntPersistPR from.
 
+#### Common Commands
 |Description|Command
 |:-------------------------------------------------------|:-----------
 |Target all AD Systems as current user on domain system.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 
