@@ -35,7 +35,7 @@ Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 1
 ## Alternative Execution Modes
 #### CollectOnly Mode
 This can be used to run collection without analysis.
-<pre>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100</pre>
+<pre>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -CollectOnly</pre>
 
 #### AnalysisOnly Mode
 This can be used to run against data collected during a CollectOnly scan.
