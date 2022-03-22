@@ -7,7 +7,7 @@ All subfolders from this project must be present in the directory you execute In
 |Target all AD Systems as current user on domain system.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 
 |Target all AD Systems as current user on domain system. <br> Add specific DC.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1
 |Target all AD Systems and authenticate using credential. <br> Add specific DC.| Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credentials domain\user
-|Target all AD Systems and authenticate using cleartext password. <br> Add specific DC.|| Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
+|Target all AD Systems and authenticate using cleartext password. <br> Add specific DC.| Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
 |Target a single computer. |Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
 |Target computer list.     |Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
 |Only run collection modules.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
