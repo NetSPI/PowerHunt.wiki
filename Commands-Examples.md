@@ -32,7 +32,16 @@ runas /netonly /user:domain\user powershell.exe
 Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credentials domain\user
 </pre> 
 
-### Command Output Example
+## Alternative Execution Modes
+#### CollectOnly Mode
+This can be used to run collection without analysis.
+<pre>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100</pre>
+
+#### AnalysisOnly Mode
+This can be used to run against data collected during a CollectOnly scan.
+<pre>Invoke-HuntPersistPR -Threads 100 -OutputDirectory c:\temp\ -AnalyzeOnly -OfflinePath c:\temp\DEMO.LOCAL-032120222126</pre>
+
+## Command Output Example
 <pre>
 Invoke-HuntPersistPR -Threads 100 -OutputDirectory c:\temp\now
  ===========================================
