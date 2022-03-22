@@ -1,5 +1,5 @@
 ## Invoke-HuntPersistPR Output
-Below is a summary of the output generated from Invoke-HuntPersistPR. Each run of the script will generate its own folder that includes the domain and the associated date/timestamp.  Files generated from Invoke-HuntPersistPR can be found in the following directories.
+Below is a summary of the output generated from Invoke-HuntPersistPR. Each run of the script will generate its own folder containing files collected and analyzed data.  Below is a summary of the output directory structure.
 
 #### Command Output Directories
 |Directory|Description
