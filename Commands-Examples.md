@@ -11,7 +11,7 @@ All subfolders from this project must be present in the directory you execute In
 |Target a single computer. |Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
 |Target computer list.     |Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
 |Only run collection modules.|Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
-|Only run analysis modules.| Invoke-HuntPersistPR -Threads 100 -OutputDirectory c:\temp\ -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
+|Only run analysis modules.| Invoke-HuntPersistPR -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
 
 ## Command Output Example
 <pre>
