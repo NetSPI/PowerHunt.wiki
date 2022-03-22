@@ -6,6 +6,8 @@ All subfolders from this project must be present in the directory you execute In
 The example below shows the syntax for running the script from a domain joined system without providing alternative credentials or a specific domain controller.
 <pre>
 Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 
+Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
+Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
 </pre>
 
 ### Example 2
@@ -24,14 +26,12 @@ Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 1
 ### Example 1
 The example below shows the syntax for running the script from a system that has NOT been joined to the target domain.
 <pre>
-runas /netonly /user:domain\user powershell.exe
-Invoke-HuntPersistPR -Threads 100 -OutputDirectory c:\temp -DomainController 10.1.1.1 -Username domain\user -password 'password'
+Invoke-HuntPersistPR -Threads 100 -OutputDirectory c:\temp -DomainController 10.1.1.1 -Username domain\user -Password 'password'
 </pre>
 
 ### Example 2
 The example below shows the syntax for running the script from a domain joined system using alternative credentials.
 <pre>
-runas /netonly /user:domain\user powershell.exe
 Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credentials domain\user
 </pre> 
 
