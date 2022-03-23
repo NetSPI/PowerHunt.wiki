@@ -1,5 +1,4 @@
-## PowerHunt Framework Structure
-Below is a summary framework's directory structure.
+Below is a summary of the PowerHunt framework's directory structure.
 |Path|Description
 |:-------------------------------------------------------|:-----------
 |PowerHunt.psm1|This the primary script.
