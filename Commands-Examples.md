@@ -23,8 +23,8 @@ All subfolders from this project must be present in the directory you execute Po
 
 ## Command Output
 <pre>
-Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100
-===========================================
+ Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100
+ ===========================================
  PowerHunt
  ===========================================
  [+][03/22/2022 17:12] Output Directory: C:\temp\Hunt-03222022171225
