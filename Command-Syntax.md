@@ -1,13 +1,13 @@
 <pre>
 NAME
-    Invoke-HuntPersistPR
+    Invoke-PowerHunt
     
 SYNOPSIS
     This is a modular threat hunting framework designed to perform data collection via PowerShell remoting and offline analysis using easy to build modules.
     
     
 SYNTAX
-    Invoke-HuntPersistPR [[-Username] <String>] [[-Password] <String>] [[-Credential] <PSCredential>] [[-DomainController] <String>] [[-Threads] <Int32>] 
+    Invoke-PowerHunt [[-Username] <String>] [[-Password] <String>] [[-Credential] <PSCredential>] [[-DomainController] <String>] [[-Threads] <Int32>] 
     [-OutputDirectory] <String> [[-RunSpaceTimeOut] <Int32>] [-ShowRunpaceError] [-CollectOnly] [-AnalyzeOnly] [[-OfflinePath] <String>] [[-ComputerName] <String>] 
     [[-ComputerList] <String>] [<CommonParameters>]
     
@@ -143,33 +143,33 @@ OUTPUTS
     
     -------------------------- EXAMPLE 1 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100
     
     -------------------------- EXAMPLE 2 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1
     
     -------------------------- EXAMPLE 3 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credentials domain\user
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credentials domain\user
     
     -------------------------- EXAMPLE 4 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
     
     -------------------------- EXAMPLE 5 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
     
     -------------------------- EXAMPLE 6 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
     
     -------------------------- EXAMPLE 7 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
     
     -------------------------- EXAMPLE 8 --------------------------
     
-    PS C:\>Invoke-HuntPersistPR -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
+    PS C:\>Invoke-PowerHunt -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
 </pre>
