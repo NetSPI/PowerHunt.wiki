@@ -8,7 +8,7 @@
 4. Run the command with the desired parameters. <br><br> <a href="https://github.com/NetSPI/PowerHunt/wiki/Commands-Examples">Command examples</a>
 
 ## Requirements
-* Domain user credentials
-* Administrative privileges on the collection targets and local system
-* PowerShell Remoting must be enabled and accessible on the target systems
+* Administrative privileges to the system PowerHunt is run from.
+* Domain user credentials with administrative privileges to the computers being targeted.
+* PowerShell Remoting must be enabled and accessible on the target systems.
 
