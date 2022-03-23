@@ -13,7 +13,7 @@ Below is a summary of the currently supported collection modules.
 |collect-services|T1569.002|Collect Windows service information.|Get-WmiObject -Class win32_service
 |collect-wmi-providers|T1047|Collect WMI provider information.|Get-WmiObject -Class __Win32Provider
 |collect-wmi-subscriptions|T1546.003|Collect WMI subscription information.|Get-WmiObject -Namespace root/subscription
-|collect-startup-user-folders|T1547.001|Collect information from user startup folders.|C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\ <br> C:\user\[username]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
+|collect-startup-files-allusers|T1547.001|Collect information from user startup folders.|C:\ProgramData\Microsoft\Windows\Start Menu\Programs\StartUp\ <br> C:\user\[username]\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup
 |collect-startup-registry-run|T1547.001|Collect information from registry run keys.|HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run\ <br> HKCU:\SOFTWARE\Microsoft\Windows\CurrentVersion\RunOnce\
 |collect-installed-software|T1505|Collect installed software list.|Get-Software
 |collect-named-pipes|T1570|Collect information from named pipes.|Get-ChildItem \\.\pipe\
