@@ -1,15 +1,23 @@
 #### Important Note
 All subfolders from this project must be present in the directory you execute PowerHunt from.
 
-#### Common Commands
+#### Authentication Examples
 |Description|Command
 |:-------------------------------------------------------|:-----------
-|Target all AD Systems as current user on domain system.|Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 
-|Target all AD Systems as current user on domain system. <br> Add specific DC.|Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1
-|Target all AD Systems and authenticate using credential. <br> Add specific DC.| Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credential domain\user
-|Target all AD Systems and authenticate using cleartext password. <br> Add specific DC.| Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
-|Target a single computer. |Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123
-|Target computer list.     |Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt
+|Current User|Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 
+|Provided <br> Password| Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
+|Provided <br> Credential| Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Credential domain\user
+
+#### Target Examples
+|Description|Command
+|:-------------------------------------------------------|:-----------
+|Active Directory (Default)| Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -DomainController 10.1.1.1 -Username domain\user -Password 'SecretPasswordHere!'
+|Single Computer | Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerName Desktop123 -Username domain\user -Password 'SecretPasswordHere!'
+|Computer List | Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -ComputerList c:\temp\computers.txt  -Username domain\user -Password 'SecretPasswordHere!'
+
+#### Misc Examples
+|Description|Command
+|:-------------------------------------------------------|:-----------
 |Only run collection modules.|Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
 |Only run analysis modules.| Invoke-PowerHunt -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
 
