@@ -19,6 +19,6 @@ Below is a summary of the currently supported collection modules.
 |collect-named-pipes|T1570|Collect information from named pipes.|Get-ChildItem \\.\pipe\
 |collect-events-4732|T1136.001|Event 4732: Member added to security group.|Get-WinEvent -FilterHashtable @{logname="security"; id="4732"}
 |collect-events-1102|T1070.001|Event 1102: Audit log cleared.|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"} 
-|collect-process|T1057|Collect list of running processes.|Get-WMIObject Win32_Process
+|collect-processes|T1057|Collect list of running processes.|Get-WMIObject Win32_Process
 |collect-connections|T1571|Collect connection and associated process information.|Get-NetTCPConnection <br> Get-WMIObject Win32_Process
   
