@@ -1,4 +1,4 @@
-Welcome to the PowerHunt wiki page! Below is an overview of PowerHunt and additional resources can be found on the right menu.
+Welcome to the PowerHunt wiki page! User and development guides can be found on the right menu, and an overview PowerHunt has been provided below.
 
 # PowerHunt
 <a href="https://github.com/NetSPI/PowerHunt/wiki"><strong>PowerHunt</strong></a> is a modular threat hunting framework written in PowerShell that leverages PowerShell Remoting for data collection on scale. <br><br> 
