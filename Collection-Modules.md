@@ -21,4 +21,11 @@ Below is a summary of the currently supported collection modules.
 |collect-events-1102|T1070.001|Event 1102: Audit log cleared.|Get-WinEvent -FilterHashtable @{logname="security"; id="1102"} 
 |collect-processes|T1057|Collect list of running processes.|Get-WMIObject Win32_Process
 |collect-connections|T1571|Collect connection and associated process information.|Get-NetTCPConnection <br> Get-WMIObject Win32_Process
+|collect-environmental-variables|a|a|a
+|collect-environmental-paths|a|a|a
+|collect-users|T1136.001| Collect local users.| Get-LocalUser
+|collect-groups|T1136.001|Collect local groups.| Get-LocalGroup
+|collect-group-members|T1136.001|Collect local group members.| Get-LocalGroupMember
+|collect-mapped-drives|a|a|a
+|collect-network-interfaces|a|a|a
   
