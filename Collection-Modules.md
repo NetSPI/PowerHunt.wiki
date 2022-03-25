@@ -26,6 +26,6 @@ Below is a summary of the currently supported collection modules.
 |collect-users|T1136.001| Collect local users.| Get-LocalUser
 |collect-groups|T1136.001|Collect local groups.| Get-LocalGroup
 |collect-group-members|T1136.001|Collect local group members.| Get-LocalGroupMember
-|collect-mapped-drives|a|a|a
-|collect-network-interfaces|a|a|a
+|collect-mapped-drives|T1039|Collect mapped drives.|Get-WmiObject -ClassName Win32_MappedLogicalDisk
+|collect-network-interfaces|T1090|Collect network interfaces|Get-NetAdapter <br>  Get-NetIPAddress <br> Get-NetConnectionProfile
   
