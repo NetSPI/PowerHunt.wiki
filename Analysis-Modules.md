@@ -44,3 +44,4 @@ Below is a summary of the currently supported analysis modules.
 |analyze-tasks-outlier-file-owner|collect-tasks|T1053.002
 |analyze-tasks-unsigned|collect-tasks|T1053.002
 |analyze-wmi-bindings|collect-wmi-bindings|T1546.003
+|analyze-wmi-bindings-creatorsid|collect-wmi-bindings|T1546.003
