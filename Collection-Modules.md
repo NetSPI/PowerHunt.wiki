@@ -6,7 +6,7 @@ All collection modules are automatically loaded from the [windows\modules\collec
 By default, all collection modules will be run.  To run a subset of the collection modules simply remove the modules you dont want to run.
 
 **Module Template** <br>
-Below is an example of a collection module.  They can be pretty freeform and dont use any standardized variables like analysis modules do.
+Below is an example of a collection module.  They are basically freeform PowerShell and don't use any standardized variables like analysis modules do.
 <pre>
 
 # Script : Invoke-PowerHunt
