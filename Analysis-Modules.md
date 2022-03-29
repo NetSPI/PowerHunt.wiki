@@ -44,7 +44,7 @@ $null = $ModuleOutputSummary.Rows.Add("$AnalysisModuleName","$ModuleType","$Anal
 
 
 **Standardized Variables**
-* $CollectedData is handed to the analysis module by PowerHunt and contains all the data from the associated collection script. Analysis operations are performed against this data set.
+* $CollectedData is handed to the analysis module by PowerHunt and contains all the data gathered by the associated collection module. Analysis operations are performed against this data set.
 * $FinalOutput usually contains a list of all final analysis results.  It is then used to write the csv/html files and count instances.
 * $ModuleOutputSummary is an object used to store summary data from all modules run.
 
