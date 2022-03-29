@@ -9,7 +9,44 @@ Analysis modules are broken into two types:
 |Search| These are analysis modules that perform detection of artifacts associated with known bad behavior. |[windows\modules\analysis\search](https://github.com/NetSPI/PowerHunt/tree/main/windows/modules/analysis/search)
 |Stack | These are analysis modules that perform anomaly detection via stacking or frequency analysis |[windows\modules\analysis\stack](https://github.com/NetSPI/PowerHunt/tree/main/windows/modules/analysis/stack)
 
-By default, all analysis modules will be run.  To run a subset of the analysis modules simply remove the modules you dont want to run.
+By default, all analysis modules will be run.  To run a subset of the analysis modules simply remove the modules you dont want to run. 
+
+**Module Template** <br>
+Below is a basic module template.
+<pre>
+# Script : Invoke-PowerHunt
+# Module : analyze-tasks-outlier-owner
+# Version: 1.0
+# Author : Scott Sutherland
+# Summary: This is script is part of the PowerHunt framework.  This looks for unusual ownership of the executables run out of tasks.
+# License: 3-clause BSD
+
+
+# Filter out common owners
+$AnalysisResult = $CollectedData | where {($_.fileowner -notlike 'NT SERVICE\TrustedInstaller' -and $_.fileowner -notlike 'NT AUTHORITY\SYSTEM' -and $_.fileowner -notlike "BUILTIN\Administrators" -and $_.fileowner -notlike "")}
+
+# Save result details
+$AnalysisModuleFileName = $_.name -replace(".ps1",".csv")
+$Time =  Get-Date -UFormat "%m/%d/%Y %R"
+$AnalysisResult | Export-Csv -NoTypeInformation "$OutputDirectory\analysis\$AnalysisSubDir\Hunt-$AnalysisModuleFileName"
+
+# Save result summary
+$AnalysisModuleFileName = $_.name -replace(".ps1","-counts.csv")
+$FinalOutput = $AnalysisResult | group FileOwner | Sort-Object count -Descending | select count,name 
+$FinalOutput | Export-Csv -NoTypeInformation "$OutputDirectory\analysis\$AnalysisSubDir\Hunt-$AnalysisModuleFileName"
+
+# Count instances
+$InstanceCount = $FinalOutput | measure | select count -expandproperty count
+
+# Save summary metrics
+$null = $ModuleOutputSummary.Rows.Add("$AnalysisModuleName","$ModuleType","$AnalysisType","$InstanceCount")
+</pre>
+
+
+**Standardized Variables**
+* $CollectedData is handed to the analysis module by PowerHunt and contains all the data from the associated collection script. Analysis operations are performed against this data set.
+* $FinalOutput usually contains a list of all final analysis results.  It is then used to write the csv/html files and count instances.
+* $ModuleOutputSummary is an object used to store summary data from all modules run.
 
 #### Current Modules
 Below is a summary of the currently supported analysis modules. 
