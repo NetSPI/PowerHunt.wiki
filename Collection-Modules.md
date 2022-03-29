@@ -5,6 +5,51 @@ All collection modules are automatically loaded from the [windows\modules\collec
 
 By default, all collection modules will be run.  To run a subset of the collection modules simply remove the modules you dont want to run.
 
+**Module Template** <br>
+Below is an example of a collection module.  They can be pretty freeform and dont use any standardized variables like analysis modules do.
+<pre>
+
+# Script : Invoke-PowerHunt
+# Module : collect-environmental-paths
+# Version: 1.0
+# Author : Scott Sutherland
+# Summary: This is script is part of the PowerHunt framework and collect connection information.
+# License: 3-clause BSD
+
+# Get list of environmental paths
+$Env:Path |
+foreach {
+    
+    $EnvPath = $_.split(",;")
+    $EnvPath | 
+    Foreach{
+
+        # Verify folder exists
+        $PathExists = Test-Path "$_"
+
+        if($PathExists -eq $true){
+            
+            # Get folder info
+            $FileInfo           =  Get-Item "$_"
+            $FileOwner          =  $FileInfo.GetAccessControl().Owner
+            $FileCreationTime   =  $FileInfo.CreationTime
+            $FileLastWriteTime  =  $FileInfo.LastWriteTime
+            $FileLastAccessTime =  $FileInfo.LastAccessTime
+        }
+
+        # Create new object
+        $Object = New-Object PSObject
+        $Object | add-member EnvPath              $_
+        $Object | add-member PathExists           $PathExists 
+        $Object | add-member FileOwner            $FileOwner 
+        $Object | add-member FileCreationTime     $FileCreationTime 
+        $Object | add-member FileLastWriteTime    $FileLastWriteTime
+        $Object | add-member FileLastAccessTime   $FileLastAccessTime
+        $Object
+    }
+}
+</pre>
+
 #### Current Modules
 Below is a summary of the currently supported collection modules. 
 |Module<Br>Name|Mitre ATT&CK ID|Module<br>Description|Collection<br>Method
