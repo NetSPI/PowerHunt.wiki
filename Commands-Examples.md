@@ -19,7 +19,7 @@ All subfolders from this project must be present in the directory you execute Po
 |Description|Command
 |:-------------------------------------------------------|:-----------
 |Only run collection modules.|Invoke-PowerHunt -OutputDirectory "c:\temp" -Threads 100 -CollectOnly
-|Only run analysis modules.| Invoke-PowerHunt -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
+|Only run analysis modules and target a pre-existing collection directory.| Invoke-PowerHunt -OutputDirectory "c:\temp" -AnalyzeOnly -OfflinePath c:\temp\Hunt-032120222126
 
 ## Command Output
 <pre>
