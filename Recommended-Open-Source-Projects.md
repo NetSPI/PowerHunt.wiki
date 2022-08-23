@@ -7,5 +7,5 @@ PowerHunt will not work in every environment because it requires PowerShell Remo
 |PSRecon|PSRecon gathers data from a remote Windows host using PowerShell (v2 or later), organizes the data into folders, hashes all extracted data, hashes PowerShell and various system properties, and sends the data off to the security team. The data can be pushed to a share, sent over email, or retained locally.|https://github.com/gfoss/PSRecon
 |ThreatHunting|A Splunk app mapped to MITRE ATT&CK to guide your threat hunts.|https://github.com/olafhartong/ThreatHunting
 |Sysmon-Modular|This is a Microsoft Sysinternals Sysmon download here configuration repository, set up modular for easier maintenance and generation of specific configs.|https://github.com/olafhartong/sysmon-modular
-|Sigma|Sigma is a generic and open signature format that allows you to describe relevant log events in a straightforward manner. |https://github.com/SigmaHQ/sigma
-|Chainsaw|Chainsaw provides a powerful ‘first-response’ capability to quickly identify threats within Windows event logs.|https://github.com/WithSecureLabs/chainsaw
+|SigmaHQ|Sigma is a generic and open signature format that allows you to describe relevant log events in a straightforward manner. |https://github.com/SigmaHQ/sigma
+|ChainSaw|Chainsaw provides a powerful ‘first-response’ capability to quickly identify threats within Windows event logs.|https://github.com/WithSecureLabs/chainsaw
