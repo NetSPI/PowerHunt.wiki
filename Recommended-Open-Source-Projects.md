@@ -9,3 +9,4 @@ PowerHunt will not work in every environment because it requires PowerShell Remo
 |Sysmon-Modular|This is a Microsoft Sysinternals Sysmon download here configuration repository, set up modular for easier maintenance and generation of specific configs.|https://github.com/olafhartong/sysmon-modular
 |SigmaHQ|Sigma is a generic and open signature format that allows you to describe relevant log events in a straightforward manner. |https://github.com/SigmaHQ/sigma
 |ChainSaw|Chainsaw provides a powerful ‘first-response’ capability to quickly identify threats within Windows event logs.|https://github.com/WithSecureLabs/chainsaw
+|Hayabusa|Hayabusa is a Windows event log fast forensics CSV timeline generator and threat hunting tool.|https://github.com/Yamato-Security/hayabusa
