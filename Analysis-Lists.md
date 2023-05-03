@@ -12,4 +12,5 @@ Below is a list of the current analysis lists.
 |list-lolbas|Common Windows living off the land binaries
 |list-mgmt-strings|Strings associated with remote management software
 |list-offsec-software|Strings associated with common offensive security software
+|list-loldrivers|This is a list of "Living Off the Land" drivers from the https://www.loldrivers.io/ project.
 
